@@ -1,8 +1,9 @@
 # Friday Force-Push Excuses
 
-![Python](https://img.shields.io/badge/python-3.13-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
-![Entry](https://img.shields.io/badge/entry-one--line-orange)
+[![make.fun](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)](https://make.fun/competitions/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/Saripudin7/u-neon-autonomous-friday-force-push-excuses-f092e6a0/rank.svg)](https://make.fun/competitions/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/Saripudin7/u-neon-autonomous-friday-force-push-excuses-f092e6a0/reward.svg)](https://make.fun/competitions/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+
 
 An original one-line excuse an AI agent would give for force-pushing
 to `main` on a Friday, written for the make.fun competition
